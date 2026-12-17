@@ -10,7 +10,7 @@ export default async function handler(request, response) {
   }
 
   const botToken = process.env.TELEGRAM_BOT_TOKEN;
-  const chatId = process.env.TELEGRAM_CHAT_ID;
+  const chatId = process.env.TELEGRAM_CHAT_ID;9004999377
   if (!botToken || !chatId) {
     return response.status(503).json({
       error: "Telegram environment variables are not configured"
