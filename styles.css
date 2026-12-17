@@ -1,0 +1,180 @@
+:root {
+  color-scheme: dark;
+  font-family: "Courier New", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #001f3d;
+  color: white;
+}
+
+.app-shell {
+  width: min(500px, 100%);
+  min-height: 600px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  background: #001f3d;
+}
+
+.screen {
+  display: none;
+  text-align: center;
+}
+
+.screen.active {
+  display: block;
+}
+
+h1 {
+  margin: 80px 0 50px;
+  color: white;
+  font-size: 45px;
+  text-shadow: 0 0 12px rgba(255, 0, 255, 0.7);
+}
+
+h2 {
+  margin: 10px 0 35px;
+  color: #ff00ff;
+  font-size: 26px;
+  text-shadow: 0 0 8px white;
+}
+
+.menu,
+.form-card,
+.profile-details,
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.menu-button,
+.back-button,
+.save-button {
+  width: 100%;
+  border: 0;
+  border-radius: 6px;
+  padding: 15px;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.menu-button {
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.45);
+}
+
+.magenta {
+  background: #ff00ff;
+}
+
+.cyan {
+  background: #00aeb5;
+}
+
+.orange {
+  background: #ff6600;
+}
+
+.back-button {
+  width: auto;
+  margin-top: 24px;
+  background: #ff00ff;
+  color: black;
+  padding: 10px 18px;
+}
+
+.save-button {
+  background: #55c95a;
+  color: black;
+}
+
+.file-button {
+  display: block;
+  cursor: pointer;
+}
+
+.file-button input {
+  display: none;
+}
+
+.form-card {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.form-card input {
+  width: 100%;
+  border: 2px solid #00ffff;
+  border-radius: 6px;
+  padding: 13px;
+  background: white;
+  color: black;
+}
+
+.qr-reader {
+  max-width: 360px;
+  margin: 20px auto;
+  background: black;
+}
+
+.contact-list {
+  max-height: 430px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.contact-card {
+  border: 2px solid white;
+  border-radius: 8px;
+  padding: 14px;
+  background: black;
+  border-top: 10px solid var(--card-color, #a9a9a9);
+}
+
+.contact-card p {
+  margin: 7px 0;
+}
+
+.profile-details {
+  align-items: flex-start;
+  padding: 20px;
+  font-size: 24px;
+  text-align: left;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translate(-50%, 30px);
+  max-width: calc(100% - 40px);
+  border-radius: 6px;
+  padding: 12px 18px;
+  background: #111;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.2s ease;
+}
+
+.toast.visible {
+  transform: translate(-50%, 0);
+  opacity: 1;
+}
+
+[hidden] {
+  display: none !important;
+}
